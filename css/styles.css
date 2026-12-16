@@ -122,3 +122,32 @@ btn:hover{
     color: var(--green-dark);
     margin-bottom: 12px;
 }
+.cta {
+    background-color: var(--green-dark);
+    color: var(--white);
+    text-align: center ;
+    padding: 64px 32px;
+}
+.cta h2 {
+    font-size: 2rem ;
+    margin-bottom: 12px;
+}
+.cta p {
+    margin-bottom: 28px;
+}
+@media (max-width :768px){
+    .site-header {
+        flex-direction:column;
+        gap: 12px;
+        padding:16px;
+    
+    }
+    .nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+    .hero h1 {
+        font-size : 1.8rem;
+    }
+}
