@@ -94,3 +94,31 @@ btn:hover{
     background-color: var(--white);
     color: var(--green-dark);
 }
+.services {
+    padding: 72px 32px ;
+    text-align: center;
+    background-color: var(--green-light);
+}
+.services h2 {
+    font-size: 2rem;
+    margin-bottom:40px;
+    color: var(--green-dark);
+}
+.service-cards {
+    display : grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 24px;
+    max-width: 1110px;
+    margin: 0 auto 40px;
+
+}
+.card{
+    background-color: var(--white);
+    padding : 28px 20px;
+    border-radius : 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0, 0.08);
+}
+.card h3 {
+    color: var(--green-dark);
+    margin-bottom: 12px;
+}
