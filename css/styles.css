@@ -141,6 +141,44 @@ body {
 .cta p {
     margin-bottom: 28px;
 }
+.page-header{
+    background: linear-gradient(135deg,var(--green-dark),var(--green));
+    color: var(--white);
+    text-align: center;
+    padding: 72px 32px;
+}
+.page-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+}
+.page-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+.service-detail{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 48px 32px;
+    border-bottom: 1px solid #dddddd;
+}
+.service-detail h2 {
+    color: var(--green-dark);
+    margin-bottom: 12px;
+}
+.service-detail p {
+    margin-bottom: 16px;
+}
+.service-detail ul {
+    padding-left: 20px;
+}
+.service-detail li {
+    margin-bottom: 6px;
+}
+.service-detail.last {
+    border-bottom: none;
+}
+
 @media (max-width :768px){
     .site-header {
         flex-direction:column;
