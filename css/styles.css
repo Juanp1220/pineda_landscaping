@@ -1,7 +1,7 @@
 :root{
     --green-dark: #2f5d34;
     --green: #4a8b3f;
-    -green-light :#eef5ec;
+    --green-light :#eef5ec;
     --text: #222222;
     --white:#ffffff;
 }
@@ -42,6 +42,10 @@ body {
 .nav-links a:hover{
     text-decoration: underline ;
 }
+.nav-links a[aria-current="page"] {
+    font-weight: bold;
+    border-bottom: 2px solid var(--white);
+}
 .btn{
     background-color: var(--green);
     color : var(--white);
@@ -49,8 +53,10 @@ body {
     border-radius:6px;
     text-decoration: none;
     font-weight:bold;
+    display: inline-block;
+    border: 2px solid transparent;
 }
-btn:hover{
+.btn:hover{
     background-color: #3b7332
 }
 .site-footer{
