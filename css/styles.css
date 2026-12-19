@@ -195,3 +195,56 @@ body {
         font-size : 1.8rem;
     }
 }
+.slogan{
+    text-align :center;
+    padding: 3rem 1rem;
+}
+.slogan blockquote{
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 1px;
+    color:var(--green)
+}
+.about-section{
+    max-width:  800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+.about-section h2 {
+    margin-bottom: 1rem ;
+}
+.about-section p {
+    line-height: 1.7;
+}
+.stats{
+    display :flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+}
+.stat{
+    flex: 1.1 200px;
+    max-width: 250px;
+    text-align: center;
+    padding : 1.54rem;
+    border: 2px solid var(--green);
+    border-radius: 8px;
+}
+.stat h3 {
+    font-size: 2rem;
+    color: var(--green);
+    margin-bottom: 0.5rem;
+}
+.cta {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+.cta h2{
+    margin-bottom: 1.5rem;
+}
+.site-footer a{
+    color: var(--white);
+}
