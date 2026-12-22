@@ -1,0 +1,30 @@
+const form = document.querySelector(".contact-form");
+
+if (form) {
+    const status = document.querySelector(".form-status");
+
+    form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        status.textContent = "Sending...";
+
+        try {
+            const response = await fetch(form.action, {
+                method: "POST",
+                body: new FormData(form),
+                headers: { Accept: "application/json" }
+            });
+
+            if (response.ok) {
+                status.textContent = "Thanks! We'll be in touch soon.";
+                form.reset();
+            } else {
+                const data = await response.json();
+                console.log("Formspree said:", data);
+                status.textContent = "Something went wrong. Please call us at (404) 913-4061.";
+            }
+        } catch (error) {
+            console.log("Error:", error);
+            status.textContent = "Couldn't connect. Please call us at (404) 913-4061.";
+        }
+    });
+}
