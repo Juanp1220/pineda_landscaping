@@ -38,3 +38,23 @@ if (form) {
         }
     });
 }
+
+const slides = document.querySelectorAll(".slide");
+
+if (slides.length > 1) {
+    let current = 0;
+
+    setInterval(function () {
+        const next = (current + 1) % slides.length;
+
+        slides.forEach(function (slide) {
+            slide.classList.remove("previous");
+        });
+
+        slides[current].classList.remove("active");
+        slides[current].classList.add("previous");
+        slides[next].classList.add("active");
+
+        current = next;
+    }, 7000);
+}

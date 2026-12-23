@@ -11,11 +11,12 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body>
+<!-- CHANGED: added the class -->
+<body class="services-page">
     <header class="site-header">
         <a href="index.html" class="logo">Pineda Landscaping</a>
         <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
-         <nav id="main-nav">
+        <nav id="main-nav">
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="services.html" aria-current="page">Services</a></li>
@@ -26,56 +27,73 @@
     </header>
     <main>
         <section class="page-header">
+            <!-- NEW: slideshow (one photo for now) -->
+            <div class="slideshow">
+                <img class="slide active" src="images/hero.jpg" alt="">
+            </div>
             <h1>Our Services</h1>
             <p>From weekly lawn care to custom patios, Pineda Landscaping keeps homes and businesses across Alpharetta
                 looking their best.</p>
         </section>
 
-        <section class="service-detail">
-            <h2>Lawn &amp; Yard Maintenance</h2>
-            <p>A well-kept lawn sets the tone for your whole property. Our crew handles the routine work on a schedule
-                that fits you, so your yard stays clean and sharp all year.</p>
-            <ul>
-                <li>Lawn mowing and edging</li>
-                <li>Seasonal cleanups</li>
-                <li>Leaf and debris blowing</li>
-            </ul>
-        </section>
+        <!-- NEW: box around the four cards -->
+        <div class="service-grid">
+            <section class="service-detail">
+                <h2>Lawn &amp; Yard Maintenance</h2>
+                <p>A well-kept lawn sets the tone for your whole property. Our crew handles the routine work on a
+                    schedule that fits you, so your yard stays clean and sharp all year.</p>
+                <ul>
+                    <li>Mowing and edging</li>
+                    <li>Seasonal cleanups</li>
+                    <li>Leaf and debris blowing</li>
+                    <li>Lawn aeration</li>
+                    <li>Overseeding</li>
+                    <li>String trimming</li>
+                </ul>
+            </section>
 
-        <section class="service-detail">
-            <h2>Plant, Shrub &amp; Tree Care</h2>
-            <p>Healthy, well-shaped plants make a property look cared for. We keep your beds tidy, your shrubs trimmed,
-                and your trees in good condition.</p>
-            <ul>
-                <li>Flower bed maintenance</li>
-                <li>Hedge trimming and shrub pruning</li>
-                <li>Hand weeding</li>
-                <li>Tree services</li>
-            </ul>
-        </section>
+            <section class="service-detail">
+                <h2>Plant, Shrub &amp; Tree Care</h2>
+                <p>Healthy, well-shaped plants make a property look cared for. We keep your beds tidy, your shrubs
+                    trimmed, and your trees in good condition.</p>
+                <ul>
+                    <li>Flower bed maintenance</li>
+                    <li>Hedge trimming</li>
+                    <li>Shrub pruning</li>
+                    <li>Hand weeding</li>
+                    <li>Tree services</li>
+                    <li>Seasonal flowers</li>
+                </ul>
+            </section>
 
-        <section class="service-detail">
-            <h2>Landscape Installation</h2>
-            <p>Give your yard a fresh, finished look. We install sod for an instant green lawn and lay mulch or pine
-                straw to protect your beds and keep them looking clean.</p>
-            <ul>
-                <li>Sod installation</li>
-                <li>Mulch installation</li>
-                <li>Pine straw installation</li>
-            </ul>
-        </section>
+            <section class="service-detail">
+                <h2>Landscape Installation</h2>
+                <p>Give your yard a fresh, finished look. We install sod for an instant green lawn and lay mulch or
+                    pine straw to protect your beds and keep them looking clean.</p>
+                <ul>
+                    <li>Sod installation</li>
+                    <li>Mulch installation</li>
+                    <li>Pine straw installation</li>
+                    <li>Shrub and tree planting</li>
+                    <li>Flower bed edging</li>
+                    <li>Decorative rock</li>
+                </ul>
+            </section>
 
-        <section class="service-detail last">
-            <h2>Hardscaping</h2>
-            <p>Add space and structure to your property with hardscaping built to last. We design and build patios,
-                walkways, and walls that look great and hold up for years.</p>
-            <ul>
-                <li>Patios</li>
-                <li>Walkways</li>
-                <li>Brick walls</li>
-                <li>Retaining walls</li>
-            </ul>
-        </section>
+            <section class="service-detail">
+                <h2>Hardscaping</h2>
+                <p>Add space and structure to your property with hardscaping built to last. We design and build patios,
+                    walkways, and walls that look great and hold up for years.</p>
+                <ul>
+                    <li>Patios</li>
+                    <li>Walkways</li>
+                    <li>Brick walls</li>
+                    <li>Retaining walls</li>
+                    <li>Stone steps</li>
+                    <li>Fire pits</li>
+                </ul>
+            </section>
+        </div>
 
         <section class="cta">
             <h2>Ready to Transform Your Property?</h2>
