@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Pineda Landscaping</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
     <link rel="stylesheet" href="css/styles.css">
-    <script src ="js/main.js" defer></script>
+    <script src="js/main.js" defer></script>
 </head>
-<body class ="photo-page contact-page">
+
+<body class="photo-page contact-page">
     <header class="site-header">
         <a href="index.html" class="logo">Pineda Landscaping</a>
-        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false"
+            aria-controls="main-nav">&#9776;</button>
         <nav id="main-nav">
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
@@ -20,49 +23,52 @@
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
             </ul>
         </nav>
-</header>
-<main>
-    <section class = "page-header">
-        <h1>Get a Free Estimate</h1>
-        <p>Tell us about your yard and we'll get back to you soon.</p>
-    </section>
-    <section class = "contact-section">
-        <form class="contact-form" action="https://formspree.io/f/moewkopd" method="POST">
-            <div class="form-group">
-                <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" required>
-            </div>
-            <div class="form-group">
-                <label for ="email">Email</label>
-                <input type = "email" id="email" name="email" required>
-            </div>
-            <div class="form-group">
-                <label for="phone">Phone</label>
-                <input type="tel" id="phone" name="phone">
-            </div>
-            <div class="form-group">
-                <label for="service">Service Needed</label>
-                <select id ="service" name ="service" required>
-                    <option value =""disabled selected>Choose a service </option>
-                    <option value ="Lawn-care">Lawn Care</option>
-                    <option value="Landscaping">Landscaping</option>
-                    <option value="other">Other</option>
-                </select>
-            </div>
-            <div class ="form-group">
-                <label for="message">Tell Us About Your Work</label>
-                <textarea id="message" name="message" rows="5"></textarea>
-            </div>
-            <button type="submit" class="btn">Send Request</button>
-            <p class="form-status" role="status"></p>
-        </form>
-    </section>
-</main>
- <footer class="site-footer">
+    </header>
+    <main>
+        <section class="page-header">
+            <h1>Get a Free Estimate</h1>
+            <p>Tell us about your yard and we'll get back to you soon.</p>
+        </section>
+        <section class="contact-section">
+            <form class="contact-form" action="https://formspree.io/f/moewkopd" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="service">Service Needed</label>
+                    <select id="service" name="service" required>
+                        <option value="" disabled selected>Choose a service </option>
+                        <option value="Lawn and Yard Maintenance">Lawn &amp; Yard Maintenance</option>
+                        <option value="Plant, Shrub and Tree Care">Plant, Shrub &amp; Tree Care</option>
+                        <option value="Landscape Installation">Landscape Installation</option>
+                        <option value="Hardscaping">Hardscaping</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Tell Us About Your Work</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn">Send Request</button>
+                <p class="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
         <p>Pineda Landscaping</p>
         <p>Serving Alpharetta, GA and surrounding areas</p>
         <p>Phone: <a href="tel:+14049134061">(404) 913-4061</a></p>
         <p>&copy; 2026 Pineda Landscaping. All rights reserved.</p>
     </footer>
 </body>
+
 </html>
